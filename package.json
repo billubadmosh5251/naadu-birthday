@@ -5,10 +5,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/generate-photo-manifest.mjs && vite",
-    "build": "node scripts/generate-photo-manifest.mjs && vite build",
-    "preview": "vite preview"
-  },
+  "dev": "node scripts/generate-photo-manifest.mjs && vite",
+  "build": "node scripts/generate-photo-manifest.mjs && vite build"
+},
   "dependencies": {
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
