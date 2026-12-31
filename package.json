@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
   "dev": "node scripts/generate-photo-manifest.mjs && vite",
-  "build": "node scripts/generate-photo-manifest.mjs && vite build"
+  "build": "node scripts/generate-photo-manifest.mjs && node ./node_modules/vite/bin/vite.js build"
 },
   "dependencies": {
     "lucide-react": "^0.468.0",
